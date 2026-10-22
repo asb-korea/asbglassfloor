@@ -84,6 +84,7 @@ export default function ReferencesPage() {
     const [activeFilter, setActiveFilter] = useState("ALL");
     const [isMuted, setIsMuted] = useState(true);
     const heroRef = useRef<HTMLDivElement>(null);
+    const bridgeRef = useRef<HTMLElement>(null);
     const scannerRef = useRef<HTMLDivElement>(null);
     const videoRef = useRef<HTMLVideoElement>(null);
 
@@ -92,8 +93,13 @@ export default function ReferencesPage() {
     };
 
     const scrollToContent = () => {
+        if (!bridgeRef.current) return;
+
+        const navigationOffset = window.innerWidth < 768 ? 80 : 104;
+        const bridgeTop = bridgeRef.current.getBoundingClientRect().top + window.scrollY;
+
         window.scrollTo({
-            top: window.innerHeight,
+            top: bridgeTop - navigationOffset,
             behavior: "smooth"
         });
     };
@@ -143,7 +149,7 @@ export default function ReferencesPage() {
             >
                 {/* Abstract Dark Glass Background */}
                 <div className="absolute inset-0 z-0 overflow-hidden pointer-events-none">
-                    <div className="absolute inset-0 bg-gradient-to-b from-transparent to-[#111] z-10" />
+                    <div className="absolute inset-0 z-10 bg-gradient-to-b from-black/10 via-black/25 to-[#111]" />
                     <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[100vw] h-[56.25vw] min-h-screen min-w-[177.77vh] opacity-80">
                         <video
                             ref={videoRef}
@@ -166,14 +172,14 @@ export default function ReferencesPage() {
                     <span className="text-sm font-medium tracking-wide">{isMuted ? "UNMUTE" : "MUTE"}</span>
                 </button>
                 {/* Bottom Gradient Fade */}
-                <div className="absolute bottom-0 left-0 w-full h-64 bg-gradient-to-t from-[#111] to-transparent z-10 pointer-events-none" />
+                <div className="pointer-events-none absolute bottom-0 left-0 z-10 h-80 w-full bg-gradient-to-t from-[#111] via-[#111]/85 to-transparent" />
 
                 <div className="relative z-20 px-8 pb-16 max-w-6xl origin-bottom-left transform scale-[0.8]">
                     <h1 className="text-4xl md:text-7xl font-extrabold tracking-tighter text-white/90 mb-6 leading-none">
                         ASB 프로젝트
                     </h1>
                     <p className="text-xl md:text-2xl text-gray-300 font-light tracking-wider">
-                        프로스포츠, 공공체육시설, 교육시설까지 다양한 프로젝트
+                        세계 곳곳의 프로젝트를 통해 쌓아온 ASB GlassFloor의 경험과 기술력.
                     </p>
 
                     {/* Signature LED Line */}
@@ -193,8 +199,58 @@ export default function ReferencesPage() {
                 </div>
             </section>
 
-            {/* 2. Filter System (Restored) */}
-            <section className="py-12 px-6 sticky top-0 z-40 bg-[#111]/90 backdrop-blur-md border-b border-white/10">
+            {/* 2. Global References Bridge */}
+            <section
+                ref={bridgeRef}
+                aria-labelledby="global-references-title"
+                className="relative overflow-hidden bg-[#111] px-5 py-20 text-center text-white sm:px-8 sm:py-24 md:px-12 md:py-32 lg:py-36"
+            >
+                <div
+                    aria-hidden="true"
+                    className="pointer-events-none absolute inset-0 overflow-hidden"
+                    style={{
+                        WebkitMaskImage: "linear-gradient(to bottom, transparent 0%, black 16%, black 68%, transparent 100%)",
+                        maskImage: "linear-gradient(to bottom, transparent 0%, black 16%, black 68%, transparent 100%)",
+                    }}
+                >
+                    <div
+                        className="absolute inset-0 opacity-40"
+                        style={{
+                            backgroundImage:
+                                "linear-gradient(rgba(77, 159, 255, 0.105) 1px, transparent 1px), linear-gradient(90deg, rgba(77, 159, 255, 0.105) 1px, transparent 1px)",
+                            backgroundSize: "64px 64px",
+                        }}
+                    />
+                    <div className="absolute left-1/2 top-1/2 h-[70%] w-[82%] max-w-[1100px] -translate-x-1/2 -translate-y-1/2 border border-[#4D9FFF]/10">
+                        <div className="absolute left-1/2 top-0 h-full w-px -translate-x-1/2 bg-[#4D9FFF]/10" />
+                        <div className="absolute left-1/2 top-1/2 aspect-square h-[34%] -translate-x-1/2 -translate-y-1/2 rounded-full border border-[#4D9FFF]/10" />
+                    </div>
+                    <div className="absolute inset-0 bg-black/25" />
+                </div>
+
+                <div className="relative z-10 mx-auto w-full max-w-7xl">
+                    <span className="text-[10px] font-bold tracking-[0.24em] text-[#4D9FFF] sm:text-xs sm:tracking-[0.3em] md:tracking-[0.34em]">
+                        GLOBAL REFERENCES
+                    </span>
+                    <h2
+                        id="global-references-title"
+                        className="mt-5 text-[clamp(1.75rem,7.5vw,2.25rem)] font-medium leading-[1.25] tracking-tight text-white sm:mt-6 md:text-[clamp(2.25rem,4vw,3.5rem)]"
+                    >
+                        250건 이상의 글로벌 프로젝트
+                    </h2>
+                    <p className="mx-auto mt-5 max-w-[78rem] text-sm leading-[1.85] text-white/65 sm:text-[15px] md:mt-6 md:text-base md:leading-[1.8]">
+                        <span className="md:block">
+                            국제 스포츠 대회부터 프로스포츠, 공공체육시설과 교육시설까지,
+                        </span>{" "}
+                        <span className="md:block">
+                            공간의 특성과 활용 목적에 맞춰 적용된 ASB GlassFloor의 프로젝트를 소개합니다.
+                        </span>
+                    </p>
+                </div>
+            </section>
+
+            {/* 3. Filter System (Restored) */}
+            <section className="sticky top-0 z-40 bg-[#111]/90 px-6 py-12 backdrop-blur-md">
                 <div className="container mx-auto max-w-[1700px] flex flex-wrap gap-4 items-center justify-center md:justify-start">
                     {categories.map((cat) => (
                         <button
@@ -214,7 +270,7 @@ export default function ReferencesPage() {
                 </div>
             </section>
 
-            {/* 3. Project Gallery Grid */}
+            {/* 4. Project Gallery Grid */}
             {/* Using strict custom styles matching request */}
             <section className="py-[40px] px-[20px] bg-[#111]">
                 <div className="w-full max-w-[1700px] mx-auto">

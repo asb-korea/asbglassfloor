@@ -1,0 +1,1 @@
+Preview deployment check after reconnecting both GlassFloor Vercel projects. Do not merge.

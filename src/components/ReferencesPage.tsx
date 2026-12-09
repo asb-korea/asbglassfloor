@@ -29,7 +29,7 @@ const projects = [
     {
         type: "M",
         title: "OYM",
-        location: "Zug, Swiss",
+        location: "Zug, Switzerland",
         image: "/OYM/OYM_swiss.jpg",
         slug: "OYM-College"
     },
@@ -58,7 +58,7 @@ const projects = [
     {
         type: "M",
         title: "Oxford University",
-        location: "Wellington Square, UK",
+        location: "Oxford, UK",
         image: "/University of oxford/asb_referenzen_oxford_03.jpg",
         slug: "Oxford-University"
     },

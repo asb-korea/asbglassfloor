@@ -1,9 +1,10 @@
 import { MetadataRoute } from 'next'
+import { LISTED_REFERENCE_SLUGS } from '@/data/referenceProjects'
 
 export default function sitemap(): MetadataRoute.Sitemap {
     const baseUrl = 'https://www.globecorp.co.kr'
 
-    return [
+    const pages: MetadataRoute.Sitemap = [
         {
             url: baseUrl,
             lastModified: new Date(),
@@ -52,5 +53,27 @@ export default function sitemap(): MetadataRoute.Sitemap {
             changeFrequency: 'weekly',
             priority: 0.8,
         },
+        {
+            url: `${baseUrl}/lumiflex`,
+            lastModified: new Date(),
+            changeFrequency: 'monthly',
+            priority: 0.8,
+        },
+        {
+            url: `${baseUrl}/certifications`,
+            lastModified: new Date(),
+            changeFrequency: 'monthly',
+            priority: 0.5,
+        },
     ]
+
+    // 시공 사례 상세 페이지 (목록에 보이는 사례만)
+    const references: MetadataRoute.Sitemap = LISTED_REFERENCE_SLUGS.map((slug) => ({
+        url: `${baseUrl}/references/${slug}`,
+        lastModified: new Date(),
+        changeFrequency: 'monthly',
+        priority: 0.6,
+    }))
+
+    return [...pages, ...references]
 }

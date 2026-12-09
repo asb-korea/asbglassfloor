@@ -2,10 +2,11 @@
 import ProductHero from "@/components/products/ProductHero";
 import TrySystemDemo from "@/components/TrySystemDemo";
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
     title: "Try Our System | ASB GlassFloor",
-    description: "Experience the interactive MultiSports system in action.",
+    description: "ASB 스마트코트 데모: 단 한 번의 터치로 다양한 스포츠 종목을 자유롭게 전환해 보세요.",
     keywords: [
         "ASB GlassFloor demo",
         "ASB 스마트코트 데모",
@@ -14,7 +15,8 @@ export const metadata: Metadata = {
         "스마트코트 시뮬레이션",
         "인터랙티브 스포츠 코트",
     ],
-};
+    path: "/try-our-system",
+});
 
 export default function TryOurSystemPage() {
     return (

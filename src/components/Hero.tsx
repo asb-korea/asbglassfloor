@@ -83,6 +83,8 @@ export default function Hero() {
         )}
       </button>
 
+      {/* 검색엔진·화면낭독기용 대표 제목 (화면에는 안 보임) */}
+      <h1 className="sr-only">ASB GlassFloor Korea | GLOBE</h1>
       <div className="relative z-20 px-4" />
 
       {/* Scroll Indicator */}

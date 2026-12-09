@@ -8,9 +8,6 @@ const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.globecorp.co.kr"),
-  alternates: {
-    canonical: "/",
-  },
   title: "ASB GlassFloor Korea | GLOBE",
   description: "GLOBE는 ASB GlassFloor 한국 공식 파트너로 LED 스포츠 플로어와 스마트코트 솔루션을 제공합니다.",
   keywords: [

@@ -1,7 +1,8 @@
 import ReferencesPage from "@/components/ReferencesPage";
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
     title: "시공 및 도입 사례 | ASB GlassFloor",
     description: "NBA, FIBA, BMW Park, Oxford University 등 전 세계 ASB GlassFloor 및 스마트코트 도입 사례를 확인하세요.",
     keywords: [
@@ -15,7 +16,8 @@ export const metadata: Metadata = {
         "Oxford ASB GlassFloor",
         "스포츠 플로어 레퍼런스",
     ],
-};
+    path: "/references",
+});
 
 export default function Page() {
     return <ReferencesPage />;

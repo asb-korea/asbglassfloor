@@ -3,8 +3,9 @@ import MultiSportsAdvantages from "@/components/products/MultiSportsAdvantages";
 import MultiSportsProjects from "@/components/products/MultiSportsProjects";
 
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
     title: "ASB 스마트코트 | ASB GlassFloor",
     description: "ASB 스마트코트는 다양한 스포츠 라인을 즉시 전환해 하나의 공간에서 여러 종목을 구현하는 멀티스포츠 코트 솔루션입니다.",
     keywords: [
@@ -22,7 +23,8 @@ export const metadata: Metadata = {
         "실내 스포츠 플로어",
         "ASB GlassFloor",
     ],
-};
+    path: "/smartcourt",
+});
 
 export default function ProductsPage() {
     return (

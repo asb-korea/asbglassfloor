@@ -16,7 +16,7 @@ const projectData: Record<string, any> = {
         year: "2024",
         image: "/asb-glassfloor-nba-as24-led-court-celebrity-2-scaled.webp",
         video: "/NBA/NBA UNVEILS STATE-OF-THE-ART LED COURT FOR ALL-STAR 2024 EVENTS TAKING PLACE AT LUCAS OIL STADIUM.mp4",
-        contentVideo: "/NBA/NBA_SlamDunk_2024.mov",
+        contentVideo: "/NBA/NBA_SlamDunk_2024.mp4",
         about: `
             ASB GlassFloor는 NBA All-Star 2024를 통해 꿈의 무대인 NBA에 첫 선을 보이며 강렬한 파급력을 증명했습니다. Lucas Oil Stadium을 가득 메운 35,000명의 관중 앞에서, 당사의 디지털 코트는 Ruffles NBA All-Star Celebrity Game과 State Farm® All-Star Saturday Night의 핵심 무대로 채택되었습니다. 이 혁신적인 솔루션은 선수들에게는 최상의 퍼포먼스 환경을, 팬들에게는 잊을 수 없는 시각적 감동을 선사했습니다.
         `,
@@ -27,12 +27,12 @@ const projectData: Record<string, any> = {
         ],
         gallery: [
             "/NBA/NBA_Slide_0.jpg.webp",
-            "/NBA/NBA_Slide_2.png",
+            "/NBA/NBA_Slide_2.jpg",
             "/NBA/NBA_Slide_1.webp",
             "/NBA/NBA_Slide_4.webp",
             "/NBA/NBA_Slide_3.webp",
             "/NBA/NBA_Slide_6.webp",
-            "/NBA/NBA-AS24-LED-Court-Skills-2.png",
+            "/NBA/NBA-AS24-LED-Court-Skills-2.jpg",
             "/NBA/NBA_Slide_5.webp",
             "/NBA/csm_02152024_All-Star-Saturday-Night-Dunk__NBA__1__227983caf9.webp"
         ],

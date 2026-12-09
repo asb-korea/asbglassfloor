@@ -51,13 +51,13 @@ export default function TrySystemDemo() {
                             className="absolute inset-0 transition-opacity duration-500"
                             style={{ opacity: activeSport === "no-line" ? 1 : 0 }}
                         >
-                            <img src="/sports-demo/no-line.png" alt="No Line" className="h-full w-full object-cover" />
+                            <img src="/sports-demo/no-line.jpg" alt="No Line" className="h-full w-full object-cover" />
                         </div>
                         {sports.map((sport) => (
                             sport.id !== "no-line" && (
                                 <img
                                     key={sport.id}
-                                    src={`/sports-demo/${sport.id}.png`}
+                                    src={`/sports-demo/${sport.id}.jpg`}
                                     alt={sport.id}
                                     className="absolute inset-0 h-full w-full object-cover transition-opacity duration-500"
                                     style={{ opacity: activeSport === sport.id ? 1 : 0 }}

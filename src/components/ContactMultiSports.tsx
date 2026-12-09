@@ -42,7 +42,7 @@ export default function ContactMultiSports() {
                 {/* Sport Image Layer */}
                 <div className="absolute inset-x-0 top-0 flex items-center justify-center px-5 pt-20 md:px-10 md:pt-24" style={{ height: '55%' }}>
                     <img
-                        src={`/sports-demo/${activeSport}.png`}
+                        src={`/sports-demo/${activeSport}.jpg`}
                         alt={activeSport}
                         className="h-full w-auto max-w-full object-contain transition-opacity duration-500"
                     />

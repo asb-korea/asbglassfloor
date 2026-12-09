@@ -1,4 +1,5 @@
 import Hero from "@/components/Hero";
+import HomeIntro from "@/components/HomeIntro";
 import CoreFeatures from "@/components/CoreFeatures";
 import ProductShowcase from "@/components/ProductShowcase";
 import MultiSportsDemo from "@/components/MultiSportsDemo";
@@ -91,6 +92,7 @@ export default function Home() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(homeJsonLd) }}
       />
       <Hero />
+      <HomeIntro />
       <CoreFeatures />
       <ProductShowcase />
       <MultiSportsDemo />

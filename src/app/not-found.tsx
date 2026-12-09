@@ -11,13 +11,13 @@ const outline =
 
 export default function NotFound() {
     return (
-        <section className="flex min-h-screen items-center justify-center bg-deepBlack px-6 pb-20 pt-[120px] text-center text-white">
+        <section className="flex min-h-screen items-center justify-center bg-deepBlack px-6 pb-[104px] pt-[144px] text-center text-white">
             <div>
-                <p className="mb-[26px] text-[15px] font-bold leading-none tracking-[0.3em] text-electricCyan">
+                <p className="mb-[50px] text-[15px] font-bold leading-none tracking-[0.3em] text-electricCyan">
                     404 · PAGE NOT FOUND
                 </p>
-                <h1 className="mb-[18px] text-[40px] font-extrabold">페이지를 찾을 수 없습니다</h1>
-                <p className="mb-11 text-[17px] leading-[1.8] text-gray-400">
+                <h1 className="mb-[42px] text-[40px] font-extrabold">페이지를 찾을 수 없습니다</h1>
+                <p className="mb-[68px] text-[17px] leading-[1.8] text-gray-400">
                     주소가 바뀌었거나 삭제된 페이지입니다.
                     <br />
                     아래 버튼으로 이동해 주세요.

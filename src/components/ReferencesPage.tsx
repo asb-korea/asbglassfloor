@@ -29,7 +29,7 @@ const projects = [
     {
         type: "M",
         title: "OYM",
-        location: "Zug, Swiss",
+        location: "Zug, Switzerland",
         image: "/OYM/OYM_swiss.jpg",
         slug: "OYM-College"
     },
@@ -58,7 +58,7 @@ const projects = [
     {
         type: "M",
         title: "Oxford University",
-        location: "Wellington Square, UK",
+        location: "Oxford, UK",
         image: "/University of oxford/asb_referenzen_oxford_03.jpg",
         slug: "Oxford-University"
     },
@@ -179,7 +179,7 @@ export default function ReferencesPage() {
                         ASB 프로젝트
                     </h1>
                     <p className="text-xl md:text-2xl text-gray-300 font-light tracking-wider">
-                        세계 곳곳의 프로젝트를 통해 쌓아온 ASB GlassFloor의 경험과 기술력.
+                        세계 곳곳의 프로젝트를 통해 쌓아온 ASB GlassFloor의 경험과 기술력
                     </p>
 
                     {/* Signature LED Line */}
@@ -221,6 +221,51 @@ export default function ReferencesPage() {
                             backgroundSize: "64px 64px",
                         }}
                     />
+                    <div className="references-world-map absolute inset-0">
+                        <Image
+                            src="/references/world-map-blueprint.png"
+                            alt=""
+                            fill
+                            unoptimized
+                            sizes="100vw"
+                            className="object-contain"
+                        />
+                        <svg
+                            className="references-map-points absolute inset-0 h-full w-full"
+                            viewBox="0 0 1774 887"
+                            preserveAspectRatio="xMidYMid meet"
+                            aria-hidden="true"
+                        >
+                            <circle cx="350" cy="285" r="5" style={{ animationDelay: "-1s" }} />
+                            <circle cx="430" cy="390" r="4" style={{ animationDelay: "-3s" }} />
+                            <circle cx="505" cy="625" r="5" style={{ animationDelay: "-5s" }} />
+                            <circle cx="885" cy="315" r="4" style={{ animationDelay: "-2s" }} />
+                            <circle cx="1050" cy="430" r="5" style={{ animationDelay: "-6s" }} />
+                            <circle cx="1270" cy="485" r="4" style={{ animationDelay: "-4s" }} />
+                            <circle cx="1450" cy="350" r="5" style={{ animationDelay: "-7s" }} />
+                            <circle cx="1515" cy="670" r="4" style={{ animationDelay: "-2.5s" }} />
+                            <circle cx="245" cy="250" r="4" style={{ animationDelay: "-4.5s" }} />
+                            <circle cx="300" cy="350" r="3.5" style={{ animationDelay: "-1.5s" }} />
+                            <circle cx="390" cy="335" r="3.5" style={{ animationDelay: "-5.5s" }} />
+                            <circle cx="455" cy="470" r="4" style={{ animationDelay: "-2.2s" }} />
+                            <circle cx="535" cy="555" r="3.5" style={{ animationDelay: "-6.5s" }} />
+                            <circle cx="555" cy="705" r="4" style={{ animationDelay: "-3.5s" }} />
+                            <circle cx="760" cy="290" r="3.5" style={{ animationDelay: "-0.8s" }} />
+                            <circle cx="820" cy="350" r="4" style={{ animationDelay: "-4.8s" }} />
+                            <circle cx="930" cy="380" r="3.5" style={{ animationDelay: "-2.8s" }} />
+                            <circle cx="900" cy="475" r="4" style={{ animationDelay: "-6.8s" }} />
+                            <circle cx="960" cy="585" r="3.5" style={{ animationDelay: "-1.8s" }} />
+                            <circle cx="1015" cy="690" r="4" style={{ animationDelay: "-5.8s" }} />
+                            <circle cx="1120" cy="365" r="3.5" style={{ animationDelay: "-3.8s" }} />
+                            <circle cx="1185" cy="455" r="4" style={{ animationDelay: "-0.5s" }} />
+                            <circle cx="1325" cy="395" r="3.5" style={{ animationDelay: "-4.2s" }} />
+                            <circle cx="1375" cy="470" r="4" style={{ animationDelay: "-2.4s" }} />
+                            <circle cx="1425" cy="535" r="3.5" style={{ animationDelay: "-6.2s" }} />
+                            <circle cx="1350" cy="605" r="4" style={{ animationDelay: "-3.2s" }} />
+                            <circle cx="1580" cy="610" r="3.5" style={{ animationDelay: "-1.2s" }} />
+                            <circle cx="1605" cy="735" r="4" style={{ animationDelay: "-5.2s" }} />
+                        </svg>
+                    </div>
                     <div className="absolute left-1/2 top-1/2 h-[70%] w-[82%] max-w-[1100px] -translate-x-1/2 -translate-y-1/2 border border-[#4D9FFF]/10">
                         <div className="absolute left-1/2 top-0 h-full w-px -translate-x-1/2 bg-[#4D9FFF]/10" />
                         <div className="absolute left-1/2 top-1/2 aspect-square h-[34%] -translate-x-1/2 -translate-y-1/2 rounded-full border border-[#4D9FFF]/10" />
@@ -240,10 +285,10 @@ export default function ReferencesPage() {
                     </h2>
                     <p className="mx-auto mt-5 max-w-[78rem] text-sm leading-[1.85] text-white/65 sm:text-[15px] md:mt-6 md:text-base md:leading-[1.8]">
                         <span className="md:block">
-                            국제 스포츠 대회부터 프로스포츠, 공공체육시설과 교육시설까지,
+                            국제 스포츠 대회부터 프로스포츠, 공공체육시설과 교육시설까지
                         </span>{" "}
                         <span className="md:block">
-                            공간의 특성과 활용 목적에 맞춰 적용된 ASB GlassFloor의 프로젝트를 소개합니다.
+                            공간의 특성과 활용 목적에 맞춰 적용된 ASB GlassFloor의 프로젝트를 소개합니다
                         </span>
                     </p>
                 </div>
@@ -296,8 +341,7 @@ export default function ReferencesPage() {
                                         fill
                                         className="object-cover transition-all duration-[600ms] ease-[cubic-bezier(0.25,0.46,0.45,0.94)] group-hover:scale-[1.1]"
                                     />
-                                    {/* Light Black Opaque Film */}
-                                    <div className="absolute inset-0 bg-black/30 transition-opacity duration-300 group-hover:opacity-0" />
+                                    <div className="absolute inset-0 bg-black/40 transition-opacity duration-300 group-hover:opacity-0" />
                                 </div>
 
                                 {/* LED Line Animation (Bottom) */}
@@ -310,7 +354,7 @@ export default function ReferencesPage() {
                                 <div
                                     className="absolute inset-0 z-10 flex flex-col justify-end p-[30px]"
                                     style={{
-                                        background: "linear-gradient(to top, rgba(0, 0, 0, 0.9) 0%, rgba(0, 0, 0, 0.4) 40%, transparent 100%)"
+                                        background: "linear-gradient(to top, rgba(0, 0, 0, 0.9) 0%, rgba(0, 0, 0, 0.4) 40%, transparent 65%, transparent 100%)"
                                     }}
                                 >
 

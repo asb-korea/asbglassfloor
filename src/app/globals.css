@@ -338,7 +338,55 @@ body {
   }
 }
 
+@keyframes references-world-map-breathe {
+  0%,
+  100% {
+    opacity: 0.39;
+    transform: translate3d(-0.35%, 0, 0) scale(1);
+  }
+
+  50% {
+    opacity: 0.49;
+    transform: translate3d(0.35%, -0.4%, 0) scale(1.018);
+  }
+}
+
+.references-world-map {
+  animation: references-world-map-breathe 14s ease-in-out infinite;
+  will-change: opacity, transform;
+}
+
+@keyframes references-map-point-pulse {
+  0%,
+  100% {
+    opacity: 0.42;
+    filter: drop-shadow(0 0 3px rgba(77, 159, 255, 0.65));
+  }
+
+  50% {
+    opacity: 0.9;
+    filter: drop-shadow(0 0 7px rgba(93, 211, 255, 0.9));
+  }
+}
+
+.references-map-points circle {
+  fill: #a9ecff;
+  animation: references-map-point-pulse 6s ease-in-out infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
 @media (prefers-reduced-motion: reduce) {
+  .references-world-map {
+    animation: none;
+    opacity: 0.44;
+  }
+
+  .references-map-points circle {
+    animation: none;
+    opacity: 0.58;
+  }
+
   .concept-card {
     transition: none;
   }

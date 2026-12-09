@@ -85,7 +85,7 @@ export default function Footer() {
                 {/* 5. Copyright */}
                 <div className="border-t border-white/10 pt-4 w-full max-w-7xl">
                     <p className="text-[10px] md:text-xm text-white/30 tracking-wider">
-                        COPYRIGHT © 2021 Globe Co.,Ltd. ALL RIGHTS RESERVED.
+                        COPYRIGHT © {new Date().getFullYear()} Globe Co.,Ltd. ALL RIGHTS RESERVED.
                     </p>
                 </div>
             </div>

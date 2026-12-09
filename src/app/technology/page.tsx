@@ -27,7 +27,7 @@ export default function TechnologyPage() {
             <ProductHero
                 title="ASB 테크놀로지"
                 subtitle="안정성, 내구성, 디지털 기술을 결합한 스마트 스포츠 인프라"
-                videoSrc="/메인영상.mp4"
+                videoSrc="/main-video.mp4"
             />
             <TechAdvantages />
             <TechProjects />

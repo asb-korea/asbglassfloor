@@ -185,7 +185,7 @@ export default function ContactPage() {
                                 >
                                     <option value="구매">구매</option>
                                     <option value="기술">기술</option>
-                                    <option value="파트너쉽">파트너쉽</option>
+                                    <option value="파트너십">파트너십</option>
                                     <option value="기타">기타</option>
                                 </select>
                             </div>

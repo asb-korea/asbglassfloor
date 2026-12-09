@@ -57,7 +57,7 @@ const projectData: Record<string, any> = {
             "\"농구가 변하고 있음을 느낍니다. 이번 대회를 기점으로 실내 스포츠의 풍경은 완전히 달라질 것입니다. 머지않아 각종 국제 대회와 국가대표 대항전들이 이 매력적인 유리 코트 위에서 펼쳐지며, 차세대 스포츠 환경의 표준이 될 것이라 확신합니다.\""
         ],
         gallery: [
-            "/FIBA U19 Women’s World Cup/FIBA U19 Women’s World Cup_?.jpg",
+            "/FIBA U19 Women’s World Cup/FIBA U19 Women’s World Cup_3.jpg",
             "/FIBA U19 Women’s World Cup/FIBA U19 Women’s World Cup_1.jpg",
             "/FIBA U19 Women’s World Cup/FIBA U19 Women’s World Cup_2.jpg",
             "/FIBA U19 Women’s World Cup/asb-glassfloor-source-fiba-media-43.jpg.webp"
@@ -152,7 +152,7 @@ const projectData: Record<string, any> = {
         category: "MultiSports",
         location: "Munich, Germany",
         year: "2024",
-        image: "/BMW/BMW Park_2.jpeg",
+        image: "/BMW/BMW_Park_2.jpeg",
         video: null,
         contentVideo: "/BMW/Buckets.mp4",
         about: "뮌헨 BMW 파크에서 열린 FC 바이에른과 바이센펠스의 경기에서 6,500명의 관중은 수준 높은 농구 경기와 함께 ASB 풀LED 스마트코트 풀 LED 비디오 플로어가 제공하는 엔터테인먼트를 경험했습니다. 2024년 가을 영구 설치된 이 ASB GlassFloor는 현재 경기장에 상시 운영되고 있습니다.",
@@ -166,7 +166,6 @@ const projectData: Record<string, any> = {
             "/BMW/BMW Park_1.jpeg",
 
             "/BMW/BMW Park_8.jpeg",
-            "/BMW/BMW Park_9.jpg",
             "/BMW/BMW Park_7.webp"
         ],
         glassCourtOS: null,

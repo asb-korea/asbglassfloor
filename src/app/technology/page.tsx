@@ -3,10 +3,11 @@ import TechAdvantages from "@/components/technology/TechAdvantages";
 import TechProjects from "@/components/technology/TechProjects";
 
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
     title: "Technology | ASB GlassFloor",
-    description: "Discover the advanced technology behind ASB GlassFloor. The perfect synergy of glass, aluminum, and LED.",
+    description: "ASB GlassFloor 기술: 안정성, 내구성, 디지털 기술을 결합한 스마트 스포츠 인프라.",
     keywords: [
         "ASB GlassFloor 기술",
         "스포츠 바닥재 기술",
@@ -19,7 +20,8 @@ export const metadata: Metadata = {
         "EN 14904",
         "FIBA 인증 스포츠 플로어",
     ],
-};
+    path: "/technology",
+});
 
 export default function TechnologyPage() {
     return (

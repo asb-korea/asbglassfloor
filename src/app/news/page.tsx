@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
     title: "뉴스 | ASB GlassFloor Korea",
     description: "ASB GlassFloor, 스마트코트, 풀LED 스포츠 플로어와 관련된 최신 소식과 프로젝트 뉴스를 확인하세요.",
     keywords: [
@@ -10,7 +11,8 @@ export const metadata: Metadata = {
         "글라스플로어 소식",
         "스마트 체육관 뉴스",
     ],
-};
+    path: "/news",
+});
 
 export default function NewsPage() {
     return (

@@ -1,8 +1,9 @@
 import { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import ProductHero from "@/components/products/ProductHero";
 import CertificationArchive from "@/components/certifications/CertificationArchive";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
     title: "국제 인증 | ASB GlassFloor",
     description: "국제농구연맹(FIBA), 국제배구연맹(FIVB), 국제핸드볼연맹(IHF) 등 글로벌 최고 등급 인증을 획득한 ASB GlassFloor의 성능을 확인하세요.",
     keywords: [
@@ -18,7 +19,8 @@ export const metadata: Metadata = {
         "배구 코트 인증",
         "핸드볼 코트 인증",
     ],
-};
+    path: "/certifications",
+});
 
 export default function CertificationsPage() {
     return (

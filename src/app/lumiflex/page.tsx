@@ -3,10 +3,11 @@ import LumiFlexAdvantages from "@/components/products/LumiFlexAdvantages";
 import LumiFlexProjects from "@/components/LumiFlexProjects";
 
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
     title: "ASB 풀LED 스마트코트 | ASB GlassFloor",
-    description: "The future of sports venues. Full LED video floor for unlimited possibilities in sports, events, and entertainment with ASB 풀LED 스마트코트.",
+    description: "ASB 풀LED 스마트코트: 코트 전체가 디지털 화면이 되는 풀 LED 스포츠 플로어.",
     keywords: [
         "ASB 풀LED 스마트코트",
         "ASB LumiFlex",
@@ -20,7 +21,8 @@ export const metadata: Metadata = {
         "NBA LED court",
         "ASB GlassFloor",
     ],
-};
+    path: "/lumiflex",
+});
 
 export default function LumiFlexPage() {
     return (

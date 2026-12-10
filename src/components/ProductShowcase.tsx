@@ -62,6 +62,7 @@ export default function ProductShowcase() {
                         <h2 className="led-title mb-3 text-3xl font-bold uppercase leading-none tracking-tighter transition-all duration-500 ease-out origin-left group-hover:-translate-y-2 group-hover:scale-105 md:text-5xl">
                             ASB <br /><span className="text-white">스마트코트</span>
                         </h2>
+                        <p className="mb-5 max-w-md text-[13px] font-medium leading-relaxed text-white/80 md:text-[15px]">LED 라인으로 종목을 바꾸는 멀티코트</p>
                         <button className="flex items-center gap-3 border border-white/85 bg-white/[0.03] px-5 py-3 text-xs font-bold uppercase tracking-widest text-white shadow-[0_0_18px_rgba(255,255,255,0.2),inset_0_0_12px_rgba(255,255,255,0.08)] backdrop-blur-[1px] transition-all duration-300 hover:bg-white hover:text-black hover:shadow-[0_0_24px_rgba(255,255,255,0.42)] sm:px-8 sm:text-sm">
                             Explore ASB 스마트코트 <ArrowRight size={18} />
                         </button>
@@ -90,6 +91,7 @@ export default function ProductShowcase() {
                         <h2 className="led-title mb-3 text-3xl font-bold uppercase leading-none tracking-tighter transition-all duration-500 ease-out origin-left group-hover:-translate-y-2 group-hover:scale-105 md:text-5xl">
                             ASB <br /><span className="text-white">풀LED 스마트코트</span>
                         </h2>
+                        <p className="mb-5 max-w-md text-[13px] font-medium leading-relaxed text-white/80 md:text-[15px]">NBA All-Star 2024의 LED 농구장</p>
                         <button className="flex items-center gap-3 border border-white/85 bg-white/[0.03] px-5 py-3 text-xs font-bold uppercase tracking-widest text-white shadow-[0_0_18px_rgba(255,255,255,0.2),inset_0_0_12px_rgba(255,255,255,0.08)] backdrop-blur-[1px] transition-all duration-300 hover:bg-white hover:text-black hover:shadow-[0_0_24px_rgba(255,255,255,0.42)] sm:px-8 sm:text-sm">
                             Explore 풀LED 스마트코트 <ArrowRight size={18} />
                         </button>

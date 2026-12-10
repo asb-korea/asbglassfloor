@@ -72,7 +72,7 @@ export default function Footer() {
                 </div>
 
                 {/* 회사명 한 줄 (검색엔진이 회사 이름을 읽도록) */}
-                <p className="mb-4 md:mb-3 text-center text-xs md:text-sm text-white/50 font-light tracking-wide">주식회사 글로브 · ASB GlassFloor 한국 공식 파트너</p>
+                <p className="mb-4 md:mb-3 text-center text-xs md:text-sm text-white/55 tracking-wide">주식회사 글로브 · ASB GlassFloor 한국 공식 파트너</p>
 
                 {/* 4. Contact Info (Horizontal, No Icons) */}
                 <div className="flex flex-col md:flex-row flex-wrap justify-center items-center gap-4 md:gap-12 mb-6 text-xs md:text-sm text-white/50 font-light tracking-wide">

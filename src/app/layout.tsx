@@ -97,6 +97,7 @@ export default function RootLayout({
                   "@id": "https://www.globecorp.co.kr/#organization",
                   "name": "GLOBE",
                   "alternateName": [
+                    "주식회사 글로브",
                     "GLOBE Corporation",
                     "글로브코퍼레이션",
                     "ASB GlassFloor Korea"

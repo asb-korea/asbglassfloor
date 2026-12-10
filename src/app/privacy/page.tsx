@@ -6,7 +6,7 @@ import { pageMeta } from "@/lib/seo";
 // 문의 양식의 항목이나 보관 기간이 바뀌면 이 페이지와 문의 양식의 "내용 보기"(contact/page.tsx)를 같이 고칩니다.
 export const metadata: Metadata = pageMeta({
     title: "개인정보처리방침 | ASB GlassFloor Korea",
-    description: "주식회사 글로브 홈페이지 문의 양식의 개인정보 처리 목적, 항목, 보유 기간과 보호책임자를 안내합니다.",
+    description: "주식회사 글로브 홈페이지 문의 양식의 개인정보 처리 목적, 항목, 보유 기간과 담당 부서를 안내합니다.",
     path: "/privacy",
 });
 
@@ -92,7 +92,7 @@ export default function PrivacyPage() {
 
                 <Section title="5. 정보주체의 권리와 행사 방법">
                     <p>
-                        언제든지 개인정보의 열람, 정정, 삭제, 처리 정지를 요구하실 수 있습니다. 아래 개인정보 보호책임자에게 이메일이나
+                        언제든지 개인정보의 열람, 정정, 삭제, 처리 정지를 요구하실 수 있습니다. 아래 고객지원팀에 이메일이나
                         전화로 요청하시면 지체 없이 조치합니다.
                     </p>
                 </Section>
@@ -105,10 +105,10 @@ export default function PrivacyPage() {
                     <p>홈페이지는 쿠키를 사용하지 않습니다.</p>
                 </Section>
 
-                <Section title="8. 개인정보 보호책임자">
+                <Section title="8. 개인정보 보호 담당 부서">
                     <Rows
                         rows={[
-                            ["책임자", "김기창 대표"],
+                            ["담당 부서", "고객지원팀"],
                             ["전화", "031-717-1180"],
                             ["이메일", "globe@globecorp.co.kr"],
                         ]}

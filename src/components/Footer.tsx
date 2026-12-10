@@ -85,8 +85,11 @@ export default function Footer() {
                     <span>경기도 성남시 분당구 판교역로 152, 1103</span>
                 </div>
 
-                {/* 5. Copyright */}
-                <div className="border-t border-white/10 pt-4 w-full max-w-7xl">
+                {/* 5. 개인정보처리방침 링크 + Copyright */}
+                <div className="border-t border-white/10 pt-4 w-full max-w-7xl flex flex-col items-center justify-center gap-2 md:flex-row md:gap-4">
+                    <Link href="/privacy" className="text-[11px] font-bold text-white/70 transition-colors hover:text-white">
+                        개인정보처리방침
+                    </Link>
                     <p className="text-[10px] md:text-xm text-white/30 tracking-wider">
                         COPYRIGHT © {new Date().getFullYear()} Globe Co.,Ltd. ALL RIGHTS RESERVED.
                     </p>

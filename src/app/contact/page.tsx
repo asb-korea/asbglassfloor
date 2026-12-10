@@ -26,6 +26,8 @@ export default function ContactPage() {
 
     const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">("idle");
     const [errorMessage, setErrorMessage] = useState("");
+    // 개인정보 수집·이용 안내 펼치기 (내용은 /privacy 와 같이 고칩니다)
+    const [showPrivacy, setShowPrivacy] = useState(false);
 
     const handleSubmit = async (e: React.FormEvent) => {
         e.preventDefault();
@@ -222,11 +224,43 @@ export default function ContactPage() {
                         </div>
 
                         {/* Privacy Checkbox */}
-                        <div className="flex items-center gap-3">
-                            <input type="checkbox" id="privacy" required className="accent-white w-4 h-4" />
-                            <label htmlFor="privacy" className="text-sm text-gray-400">
-                                [필수] 개인정보 수집 및 이용에 동의합니다.
-                            </label>
+                        <div>
+                            <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
+                                <input type="checkbox" id="privacy" required className="accent-white w-4 h-4" />
+                                <label htmlFor="privacy" className="text-sm text-gray-400">
+                                    [필수] 개인정보 수집 및 이용에 동의합니다.
+                                </label>
+                                <button
+                                    type="button"
+                                    onClick={() => setShowPrivacy((open) => !open)}
+                                    aria-expanded={showPrivacy}
+                                    aria-controls="privacy-details"
+                                    className="text-xs text-gray-500 underline underline-offset-4 transition-colors hover:text-white"
+                                >
+                                    {showPrivacy ? "닫기" : "내용 보기"}
+                                </button>
+                            </div>
+                            {showPrivacy && (
+                                <div id="privacy-details" className="mt-4 ml-7 space-y-3 break-keep text-[13px] leading-relaxed text-gray-400">
+                                    <dl className="grid grid-cols-[auto_1fr] gap-x-4 gap-y-1.5">
+                                        <dt className="font-semibold text-gray-300">수집 목적</dt>
+                                        <dd>문의 답변과 상담</dd>
+                                        <dt className="font-semibold text-gray-300">필수 항목</dt>
+                                        <dd>이름, 회사·기관명, 이메일, 전화번호, 문의 종류, 시스템, 내용</dd>
+                                        <dt className="font-semibold text-gray-300">선택 항목</dt>
+                                        <dd>직책</dd>
+                                        <dt className="font-semibold text-gray-300">보유 기간</dt>
+                                        <dd>문의일로부터 1년</dd>
+                                    </dl>
+                                    <p>
+                                        동의하지 않으실 수 있으며, 이 경우 양식으로는 문의를 보낼 수 없습니다. 전화(031-717-1180)나
+                                        이메일(globe@globecorp.co.kr)로 문의해 주세요.{" "}
+                                        <Link href="/privacy" className="whitespace-nowrap text-white underline underline-offset-4">
+                                            개인정보처리방침 보기
+                                        </Link>
+                                    </p>
+                                </div>
+                            )}
                         </div>
 
                         {/* Submit Button */}

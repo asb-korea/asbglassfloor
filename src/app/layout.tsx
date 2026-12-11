@@ -8,8 +8,8 @@ const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.globecorp.co.kr"),
-  title: "ASB GlassFloor Korea | GLOBE",
-  description: "GLOBE는 ASB GlassFloor 한국 공식 파트너로 LED 스포츠 플로어와 스마트코트 솔루션을 제공합니다.",
+  title: "ASB 스마트코트 | 라인이 바뀌는 LED 체육관 바닥",
+  description: "버튼 하나로 농구·배드민턴·배구·핸드볼 라인을 바꾸는 LED 유리 체육관 바닥. 독일 ASB GlassFloor 한국 공식 파트너 글로브가 도입 상담을 도와드립니다. 문의 031-717-1180",
   keywords: [
     "ASB GlassFloor",
     "ASB GlassFloor Korea",
@@ -52,10 +52,10 @@ export const metadata: Metadata = {
     "글로브코퍼레이션",
   ],
   openGraph: {
-    title: "ASB GlassFloor Korea | GLOBE",
-    description: "GLOBE는 ASB GlassFloor 한국 공식 파트너로 LED 스포츠 플로어와 스마트코트 솔루션을 제공합니다.",
+    title: "ASB 스마트코트 | 라인이 바뀌는 LED 체육관 바닥",
+    description: "버튼 하나로 농구·배드민턴·배구·핸드볼 라인을 바꾸는 LED 유리 체육관 바닥. 독일 ASB GlassFloor 한국 공식 파트너 글로브가 도입 상담을 도와드립니다. 문의 031-717-1180",
     url: "https://www.globecorp.co.kr",
-    siteName: "ASB GlassFloor Korea",
+    siteName: "ASB 스마트코트 · 글로브",
     locale: "ko_KR",
     type: "website",
     images: [
@@ -69,8 +69,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "ASB GlassFloor Korea | GLOBE",
-    description: "GLOBE는 ASB GlassFloor 한국 공식 파트너로 LED 스포츠 플로어와 스마트코트 솔루션을 제공합니다.",
+    title: "ASB 스마트코트 | 라인이 바뀌는 LED 체육관 바닥",
+    description: "버튼 하나로 농구·배드민턴·배구·핸드볼 라인을 바꾸는 LED 유리 체육관 바닥. 독일 ASB GlassFloor 한국 공식 파트너 글로브가 도입 상담을 도와드립니다. 문의 031-717-1180",
     images: ["/asb-og-image.jpg"],
   },
   other: {
@@ -136,14 +136,31 @@ export default function RootLayout({
                 {
                   "@type": "WebSite",
                   "@id": "https://www.globecorp.co.kr/#website",
-                  "name": "ASB GlassFloor Korea",
-                  "alternateName": "GLOBE",
+                  "name": "ASB 스마트코트 · 글로브",
+                  "alternateName": ["ASB GlassFloor Korea", "GLOBE"],
                   "url": "https://www.globecorp.co.kr",
                   "inLanguage": "ko-KR",
                   "publisher": {
                     "@id": "https://www.globecorp.co.kr/#organization"
                   }
                 }
+              ]
+            })
+          }}
+        />
+        {/* 네이버 '연관 채널' 표시용(네이버 서치어드바이저 안내 형식: 루트 페이지, 한 덩어리, name=사이트 이름). 홈 검색 칸 아래 블로그·유튜브·인스타그램 버튼. 바닥글 링크와 같게 유지 */}
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "Organization",
+              "name": "ASB 스마트코트 · 글로브",
+              "url": "https://www.globecorp.co.kr",
+              "sameAs": [
+                "https://blog.naver.com/asbkorea_globe",
+                "https://www.youtube.com/@ASBGlassFloor",
+                "https://instagram.com/asbglassfloor"
               ]
             })
           }}

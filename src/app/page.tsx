@@ -12,9 +12,9 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/",
   },
-  title: "ASB GlassFloor Korea | GLOBE",
+  title: "ASB 스마트코트 | 라인이 바뀌는 LED 체육관 바닥",
   description:
-    "GLOBE는 ASB GlassFloor 한국 공식 파트너로 LED 스포츠 플로어와 스마트코트 솔루션을 제공합니다.",
+    "버튼 하나로 농구·배드민턴·배구·핸드볼 라인을 바꾸는 LED 유리 체육관 바닥. 독일 ASB GlassFloor 한국 공식 파트너 글로브가 도입 상담을 도와드립니다. 문의 031-717-1180",
   keywords: [
     "ASB GlassFloor Korea",
     "ASB GlassFloor",
@@ -35,11 +35,11 @@ export const metadata: Metadata = {
     "글로브코퍼레이션",
   ],
   openGraph: {
-    title: "ASB GlassFloor Korea | GLOBE",
+    title: "ASB 스마트코트 | 라인이 바뀌는 LED 체육관 바닥",
     description:
-      "글라스플로어, LED 스포츠 플로어, 스마트코트, 스마트체육관, 멀티스포츠 코트를 위한 ASB GlassFloor 한국 공식 파트너.",
+      "버튼 하나로 농구·배드민턴·배구·핸드볼 라인을 바꾸는 LED 유리 체육관 바닥. 독일 ASB GlassFloor 한국 공식 파트너 글로브가 도입 상담을 도와드립니다. 문의 031-717-1180",
     url: "https://www.globecorp.co.kr",
-    siteName: "ASB GlassFloor Korea",
+    siteName: "ASB 스마트코트 · 글로브",
     locale: "ko_KR",
     type: "website",
     images: [
@@ -53,9 +53,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "ASB GlassFloor Korea | GLOBE",
+    title: "ASB 스마트코트 | 라인이 바뀌는 LED 체육관 바닥",
     description:
-      "글라스플로어, LED 스포츠 플로어, 스마트코트, 스마트체육관, 멀티스포츠 코트를 위한 ASB GlassFloor 한국 공식 파트너.",
+      "버튼 하나로 농구·배드민턴·배구·핸드볼 라인을 바꾸는 LED 유리 체육관 바닥. 독일 ASB GlassFloor 한국 공식 파트너 글로브가 도입 상담을 도와드립니다. 문의 031-717-1180",
     images: ["/asb-og-image.jpg"],
   },
 };

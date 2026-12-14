@@ -63,12 +63,12 @@ export default function ContactPage() {
                 });
             } else {
                 setStatus("error");
-                setErrorMessage(data.error || "Something went wrong. Please try again.");
+                setErrorMessage(data.error || "문의 전송에 실패했습니다. 잠시 후 다시 시도하시거나 전화(031-717-1180) 또는 이메일(globe@globecorp.co.kr)로 연락해 주세요.");
             }
         } catch (error) {
             console.error("Submission error:", error);
             setStatus("error");
-            setErrorMessage("Network error. Please try again later.");
+            setErrorMessage("문의 전송에 실패했습니다. 잠시 후 다시 시도하시거나 전화(031-717-1180) 또는 이메일(globe@globecorp.co.kr)로 연락해 주세요.");
         }
     };
 

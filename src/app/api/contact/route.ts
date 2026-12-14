@@ -1,5 +1,8 @@
 import { NextResponse } from 'next/server';
 import nodemailer from 'nodemailer';
+import { sendMailWithRetry } from '@/lib/sendMailWithRetry';
+
+const FAILURE_MESSAGE = '문의 전송에 실패했습니다. 잠시 후 다시 시도하시거나 전화(031-717-1180) 또는 이메일(globe@globecorp.co.kr)로 연락해 주세요.';
 
 const cleanHeader = (value: unknown, max = 160) => String(value ?? '')
     .replace(/[\r\n]+/g, ' ')
@@ -34,10 +37,7 @@ export async function POST(request: Request) {
         // Check if nodemailer options are set
         if (!process.env.SMTP_HOST || !process.env.SMTP_USER || !process.env.SMTP_PASS) {
             console.error("Missing SMTP environment variables");
-            return NextResponse.json(
-                { error: "Server configuration error. Please contact support." },
-                { status: 500 }
-            );
+            return NextResponse.json({ error: FAILURE_MESSAGE }, { status: 500 });
         }
 
         const port = Number(process.env.SMTP_PORT) || 587;
@@ -53,19 +53,10 @@ export async function POST(request: Request) {
                 user: process.env.SMTP_USER,
                 pass: smtpPass,
             },
-        });
-
-        // Verify connection configuration
-        await new Promise((resolve, reject) => {
-            transporter.verify(function (error, success) {
-                if (error) {
-                    console.error("Transporter verification failed:", error);
-                    reject(error);
-                } else {
-                    console.log("Server is ready to take our messages");
-                    resolve(success);
-                }
-            });
+            // 서버가 응답하지 않을 때 오래 붙잡혀 있지 않게 한다(다시 보내기 1번을 포함해도 1분 안팎).
+            connectionTimeout: 10_000,
+            greetingTimeout: 10_000,
+            socketTimeout: 20_000,
         });
 
         const configuredReceivers = (process.env.CONTACT_RECEIVER_EMAIL || "globe@globecorp.co.kr")
@@ -136,14 +127,16 @@ export async function POST(request: Request) {
             `,
         };
 
-        // Send email
-        await transporter.sendMail(mailOptions);
+        // 로그인은 발송할 때 한 번만 한다. 예전에는 연결 점검(verify)으로 한 번 더 로그인해서 하이웍스가 두 번째 로그인을 거절할 때가 있었다.
+        await sendMailWithRetry(() => transporter.sendMail(mailOptions), {
+            onRetry: (error) => console.warn("Mail send failed, retrying once:", error),
+        });
 
         return NextResponse.json({ success: true, message: "Email sent successfully!" });
     } catch (error) {
         console.error("Error sending email:", error);
         return NextResponse.json(
-            { error: '문의 전송에 실패했습니다. 잠시 후 다시 시도해주세요.' },
+            { error: FAILURE_MESSAGE },
             { status: 500 }
         );
     }

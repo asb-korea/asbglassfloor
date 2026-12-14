@@ -22,7 +22,7 @@ export function pageMeta({ title, description, path, keywords, noindex }: PageMe
             title,
             description,
             url: path,
-            siteName: "ASB GlassFloor Korea",
+            siteName: "ASB 스마트코트 · 글로브",
             locale: "ko_KR",
             type: "website",
             images: [OG_IMAGE],

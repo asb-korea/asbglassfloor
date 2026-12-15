@@ -35,9 +35,16 @@ export async function POST(request: Request) {
             return NextResponse.json({ error: '필수 문의 정보를 확인해주세요.' }, { status: 400 });
         }
 
+        // 회사 대시보드에도 한 부 남긴다. 메일이 실패하거나 메일 설정이 비어도 남겨서 문의를 잃지 않게 하고,
+        // 대시보드가 실패해도 방문자에게 보이는 결과는 메일 결과만 따른다(recordInquiry는 예외를 던지지 않는다).
+        const leaveCopy = (mailSent: boolean) => recordInquiry({
+            site: 'globe', name, company, jobTitle, email, phone, inquiryType, productInterest, message, mailSent,
+        });
+
         // Check if nodemailer options are set
         if (!process.env.SMTP_HOST || !process.env.SMTP_USER || !process.env.SMTP_PASS) {
             console.error("Missing SMTP environment variables");
+            await leaveCopy(false);
             return NextResponse.json({ error: FAILURE_MESSAGE }, { status: 500 });
         }
 
@@ -139,12 +146,7 @@ export async function POST(request: Request) {
             console.error("Error sending email:", error);
         }
 
-        // 회사 대시보드에도 한 부 남긴다. 메일이 실패해도 남겨서 문의를 잃지 않게 하고,
-        // 대시보드가 실패해도 방문자에게 보이는 결과는 메일 결과만 따른다(recordInquiry는 예외를 던지지 않는다).
-        await recordInquiry({
-            site: 'globe', name, company, jobTitle, email, phone, inquiryType, productInterest, message,
-            mailSent,
-        });
+        await leaveCopy(mailSent);
 
         if (!mailSent) {
             return NextResponse.json({ error: FAILURE_MESSAGE }, { status: 500 });

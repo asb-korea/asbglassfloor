@@ -5,6 +5,7 @@ import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import Image from "next/image";
 import Link from "next/link";
+import LazyVideo from "@/components/LazyVideo";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -138,7 +139,7 @@ function ProjectCard({ project }: { project: Project }) {
             <div className="project-image-container w-full lg:w-3/5 relative group">
                 <div className="aspect-[16/10] w-full relative z-10 shadow-2xl overflow-hidden rounded-sm bg-white">
                     {isVideo(currentSrc) ? (
-                        <video
+                        <LazyVideo
                             src={currentSrc}
                             autoPlay
                             loop

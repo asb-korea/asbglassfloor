@@ -35,9 +35,9 @@ export const projectData: Record<string, any> = {
         category: "풀LED 스마트코트",
         location: "Madrid, Spain",
         year: "2023",
-        image: "/FIBA U19 Women’s World Cup/SCS3391-scaled.jpg.webp",
+        image: "/FIBA-U19/SCS3391-scaled.jpg.webp",
         video: null, // No specific hero video found, fallback to image
-        contentVideo: "/FIBA U19 Women’s World Cup/FIBA unveils innovative world-premiere ASB GlassFloor court.mkv",
+        contentVideo: "/FIBA-U19/FIBA-U19-court-unveil.mp4",
         about: `
             마드리드 FIBA U19 여자 농구 월드컵은 스포츠 기술과 경기 연출의 획기적인 전환점이었습니다. 100년 넘게 이어진 목재 코트의 한계를 넘어, 8강전부터 적용된 ASB 풀LED 스마트코트는 차세대 스포츠 코트의 기준을 새롭게 정립했습니다. 오랜 기간 축적된 R&D와 까다로운 국제 인증을 통해 완성된 이 혁신적인 솔루션은, 실제 경기에서 선수들에게 최고의 퍼포먼스를 제공하며 기술적 우수성을 완벽하게 입증했습니다.
         `,
@@ -48,10 +48,10 @@ export const projectData: Record<string, any> = {
             "\"농구가 변하고 있음을 느낍니다. 이번 대회를 기점으로 실내 스포츠의 풍경은 완전히 달라질 것입니다. 머지않아 각종 국제 대회와 국가대표 대항전들이 이 매력적인 유리 코트 위에서 펼쳐지며, 차세대 스포츠 환경의 표준이 될 것이라 확신합니다.\""
         ],
         gallery: [
-            "/FIBA U19 Women’s World Cup/FIBA U19 Women’s World Cup_3.jpg",
-            "/FIBA U19 Women’s World Cup/FIBA U19 Women’s World Cup_1.jpg",
-            "/FIBA U19 Women’s World Cup/FIBA U19 Women’s World Cup_2.jpg",
-            "/FIBA U19 Women’s World Cup/asb-glassfloor-source-fiba-media-43.jpg.webp"
+            "/FIBA-U19/FIBA-U19-3.jpg",
+            "/FIBA-U19/FIBA-U19-1.jpg",
+            "/FIBA-U19/FIBA-U19-2.jpg",
+            "/FIBA-U19/asb-glassfloor-source-fiba-media-43.jpg.webp"
         ],
         glassCourtOS: null,
         nextProject: null

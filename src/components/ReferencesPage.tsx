@@ -23,7 +23,7 @@ const projects = [
         type: "L",
         title: "FIBA U19 Women’s World Cup",
         location: "Madrid, Spain",
-        image: "/FIBA U19 Women’s World Cup/SCS3391-scaled.jpg.webp",
+        image: "/FIBA-U19/SCS3391-scaled.jpg.webp",
         slug: "FIBA-U19-Womens-World-Cup"
     },
     {

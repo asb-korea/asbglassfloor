@@ -463,7 +463,7 @@ export default function MultiSportsProjects() {
                 {/* Background Image - Made to stretch as wide as possible */}
                 <div
                     className="absolute inset-0 w-full h-full bg-cover bg-center bg-no-repeat opacity-60 transition-transform duration-1000 group-hover:scale-105"
-                    style={{ backgroundImage: `url('/FIBA U19 Women’s World Cup/asb-glassfloor-source-fiba-media-41.jpg')` }}
+                    style={{ backgroundImage: `url('/FIBA-U19/asb-glassfloor-source-fiba-media-41.jpg')` }}
                 />
 
                 {/* Gradient Overlay for Text Readability */}

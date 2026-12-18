@@ -4,6 +4,7 @@ import Image from "next/image";
 import { useState, useRef, useEffect } from "react";
 import { Volume2, VolumeX } from "lucide-react";
 import gsap from "gsap";
+import LazyVideo from "@/components/LazyVideo";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
 gsap.registerPlugin(ScrollTrigger);
@@ -100,7 +101,7 @@ export default function LumiFlexInfo() {
 
                     {/* Video Layer */}
                     <div className="absolute inset-0 flex items-center justify-center">
-                        <video
+                        <LazyVideo
                             ref={videoRef}
                             src="/IGNITE THE COURT The Future of Sports Venues with ASB GlassFloor.mp4"
                             className="w-full h-full object-cover"
